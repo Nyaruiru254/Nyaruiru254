@@ -34,8 +34,6 @@ I like clean code, efficient markets, and turning chaotic numbers into smart bus
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Nyaruiru254&show_icons=true&theme=dark&hide_border=true" width="48%"/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nyaruiru254&layout=compact&theme=dark&hide_border=true" width="38%"/>
